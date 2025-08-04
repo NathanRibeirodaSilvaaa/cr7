@@ -1,0 +1,164 @@
+/* RESET E BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background-color: #fff;
+    color: #222;
+  }
+  
+  /* CORES */
+  :root {
+    --red: #C8102E;
+    --black: #000;
+    --white: #fff;
+  }
+  
+  /* NAVBAR */
+  nav {
+    position: sticky;
+    top: 0;
+    background: var(--black);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    z-index: 100;
+  }
+  nav .logo {
+    font-size: 1.5rem;
+    color: var(--red);
+    font-weight: bold;
+  }
+  nav .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+  }
+  nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color .3s;
+  }
+  nav a:hover {
+    color: var(--red);
+  }
+  
+  /* HERO */
+  .hero {
+    position: relative;
+    background: url('https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg') center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  .hero h1, .hero p {
+    position: relative;
+    z-index: 1;
+  }
+  .hero h1 {
+    font-size: 3rem;
+    color: var(--red);
+    margin-bottom: .5rem;
+  }
+  .hero p {
+    color: var(--white);
+    font-size: 1.2rem;
+  }
+  
+  /* SEÇÕES */
+  .section {
+    padding: 4rem 2rem;
+  }
+  .section:nth-of-type(even) {
+    background: var(--black);
+    color: var(--white);
+  }
+  .section:nth-of-type(odd) {
+    background: var(--white);
+    color: var(--black);
+  }
+  .section h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    border-bottom: 3px solid var(--red);
+  }
+  
+  /* BIOGRAFIA */
+  .bio-section p {
+    margin-bottom: 1rem;
+  }
+  
+  /* CARREIRA */
+  .career-section ul {
+    list-style: none;
+  }
+  .career-section li {
+    margin-bottom: .8rem;
+  }
+  .career-section strong {
+    color: var(--red);
+  }
+  
+  /* TÍTULOS */
+  .titles-section ul {
+    list-style: none;
+    columns: 2;
+    gap: 1rem;
+  }
+  .titles-section li {
+    margin-bottom: .6rem;
+  }
+  
+  /* GALERIA */
+  .gallery-section .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+    gap: 1rem;
+  }
+  .gallery-section img {
+    width: 100%;
+    border: 4px solid var(--red);
+    border-radius: 6px;
+    transition: transform .3s;
+  }
+  .gallery-section img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background: var(--black);
+    color: var(--white);
+  }
+  
+  /* RESPONSIVIDADE BÁSICA */
+  @media (max-width: 768px) {
+    .titles-section ul {
+      columns: 1;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+    }
+    .hero p {
+      font-size: 1rem;
+    }
+  }
+  
